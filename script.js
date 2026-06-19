@@ -6,11 +6,10 @@ document.addEventListener("DOMContentLoaded", function () {
   const menuBtn = document.querySelector(".menu-btn");
   const navLinks = document.querySelector(".nav-links");
 
-  alert("Menu Found: " + (menuBtn !== null));
-  alert("Nav Found: " + (navLinks !== null));
+ 
 
   menuBtn.addEventListener("click", function () {
-    alert("Clicked");
+    
     navLinks.classList.toggle("active");
   });
 });
